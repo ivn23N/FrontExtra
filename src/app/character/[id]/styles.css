@@ -1,0 +1,56 @@
+.DetailContainer {
+  max-width: 700px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  border: 1px solid #444;
+  border-radius: 12px;
+  padding: 24px;
+}
+
+.DetailContainer h2 {
+  color: #df1818;
+  font-size: 34px;
+}
+
+.BackLink {
+    align-self: flex-start;
+    color: black;
+    text-decoration: none;
+    font-family: sans-serif;
+    font-size: 16px;
+    background-color: rgb(236, 23, 23);
+    padding: 8px 16px;
+    border-radius: 25px;
+    transition: background-color 0.3s;
+}
+
+.BackLink:hover {
+    background-color: rgb(99, 91, 91);
+}
+
+.DetailCard {
+    display: flex;
+    flex-direction: row;
+    background-color: rgba(0, 0, 0, 0.8);
+    border-radius: 25px;
+    padding: 30px;
+    gap: 30px;
+    width: 100%;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.DetailImage {
+    border-radius: 50%;
+    height: 200px;
+    width: 200px;
+    object-fit: cover;
+    align-items: center;
+}
+
+.NoResultsText {
+    color: #333;
+    font-family: sans-serif;
+    padding: 40px;
+}
+

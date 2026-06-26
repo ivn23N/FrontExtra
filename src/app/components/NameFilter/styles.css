@@ -1,0 +1,37 @@
+.NameFilterContainer {
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+    align-items: center;
+}
+
+.NameFilterInput {
+    padding: 10px 15px;
+    border: 2px solid rgba(0, 0, 0, 0.8);
+    border-radius: 25px;
+    font-family: sans-serif;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.NameFilterInput:focus {
+    border-color: rgb(0, 100, 200);
+}
+
+.NameFilterButton {
+    padding: 10px 20px;
+    background-color: rgba(0, 0, 0, 0.8);
+    color: white;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-family: sans-serif;
+    font-size: 14px;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.NameFilterButton:hover {
+    background-color: black;
+    transform: scale(1.05);
+}
